@@ -13,9 +13,12 @@ Ziel war es, eine moderne, automatisierte Deployment-Architektur umzusetzen, die
 Die Architektur basiert auf einer klaren Trennung von Verantwortlichkeiten:
 
 * **Application Repository** → enthält den Anwendungscode (CI)
-* https://github.com/bcho77/flask-app-CI
+*  [CI Repository](https://github.com/bcho77/flask-app-CI)
 * **Deployment Repository (GitOps)** → enthält Kubernetes- und Helm-Konfiguration (CD)
-* [Deployment Repository](https://github.com/bcho77/flask-app-CD)
+* [CD Repository](https://github.com/bcho77/flask-app-CD)
+* **CI/CD pipeline structure**
+  ![CI/CD pipeline](CI-CD-pipeline.JPG)
+  
 
 Diese Trennung entspricht dem **GitOps-Prinzip**, bei dem Git als **Single Source of Truth** dient.
 
@@ -103,7 +106,11 @@ Durch diese Architektur wurde der gesamte Deployment-Prozess:
 * ✅ Git-basiert (GitOps)
 
 Änderungen können schnell und zuverlässig in die Produktionsumgebung ausgerollt werden.
-
+* **ArgoCD result**
+ ![Argocd Dashbord](result_flask_app.JPG)
+---
+* **Anwendung Result**
+ ![Flask-Anwendung](result-flask-2.JPG)
 ---
 
 ## 📚 Erkenntnisse & Learnings
@@ -111,7 +118,7 @@ Durch diese Architektur wurde der gesamte Deployment-Prozess:
 Dieses Projekt hat mir geholfen, praktische Erfahrung zu sammeln in:
 
 * CI/CD Pipeline Design
-* GitOps Prinzipien
+* GitOps-Prinzipien
 * Kubernetes & Container-Orchestrierung
 * Helm Chart Management
 * Automatisierung von Deployments
